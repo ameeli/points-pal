@@ -1,4 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ PointsPal
+
+Find the best credit card for your favorite airline! PointsPal helps you discover which credit cards offer the best transfer partners and rewards for your travel goals.
+
+## Features
+
+- 🔍 Search from 24+ airlines
+- 💳 Compare 16+ premium credit cards
+- ⭐ See transfer ratios and earn rates
+- 🎨 Beautiful, whimsical UI with clouds and confetti
+- 🌙 Dark mode support
+
+---
+
+This is a [Next.js](https://nextjs.org) project.
 
 ## Getting Started
 
