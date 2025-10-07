@@ -1,5 +1,6 @@
 "use client";
 
+import { Suspense } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -8,7 +9,7 @@ import { creditCards } from "@/data/cards";
 import CloudsBackground from "@/components/CloudsBackground";
 import Confetti from "@/components/Confetti";
 
-export default function ResultsPage() {
+function ResultsContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const airline = searchParams.get("airline") || "";
@@ -155,5 +156,17 @@ export default function ResultsPage() {
         )}
       </div>
     </div>
+  );
+}
+
+export default function ResultsPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen bg-gradient-to-br from-pink-200 via-purple-200 to-cyan-200 dark:from-purple-900 dark:via-pink-900 dark:to-indigo-900 flex items-center justify-center">
+        <div className="text-2xl font-bold text-purple-700 dark:text-purple-200">Loading...</div>
+      </div>
+    }>
+      <ResultsContent />
+    </Suspense>
   );
 }
